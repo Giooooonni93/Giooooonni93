@@ -71,8 +71,9 @@
 ## 🕺 Quando spengo il saldatore
 
 <p align="center">
-  <img src="https://giooooonni93.github.io/Giooooonni93/assets/mtb.svg" width="190" alt="Mountain bike con i Calabroni MTB">
-  <img src="https://giooooonni93.github.io/Giooooonni93/assets/palestra.svg" width="190" alt="Palestra, ancora una ripetizione">
-  <img src="https://giooooonni93.github.io/Giooooonni93/assets/salsa.svg" width="190" alt="Salsa: 1 2 3, 5 6 7">
-  <img src="https://giooooonni93.github.io/Giooooonni93/assets/flipper.svg" width="190" alt="Flipper Zero, lo sto esplorando">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/mtb.svg" width="250" alt="Mountain bike con i Calabroni MTB">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/trekking.svg" width="250" alt="Trekking, zaino in spalla">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/palestra.svg" width="250" alt="Palestra, ancora una ripetizione">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/salsa.svg" width="250" alt="Salsa: 1 2 3, 5 6 7">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/flipper.svg" width="250" alt="Flipper Zero, lo sto esplorando">
 </p>
