@@ -23,9 +23,12 @@
 | 🤖 | [**RoboCassano**](https://github.com/Giooooonni93/Robocassano27) | Il robot a ruote per la Rescue Line: due camere, quattro reti YOLO, una scatola nera per ogni gara e un simulatore |
 | 🚜 | [**Justice League**](https://github.com/Giooooonni93/JusticeLeaugue) | Il robot cingolato dei ragazzi: stessa missione, altro telaio |
 | 🐝 | [**Calabroni MTB**](https://github.com/Giooooonni93/Calabroni) | L'app della gara a punti 2027 dei Calabroni MTB |
-| 🐱 | **DockPet** | La mia app per Mac, scritta in Swift: un gatto e il suo amico Clawd passeggiano sul Dock. Se il MacBook scalda, salgono sulla cyclette e pedalano |
+| 🐱 | [**DockPet**](https://github.com/Giooooonni93/DockPet) | La mia app per Mac, scritta in Swift: un gatto e il coleottero Baco vivono sul Dock. Se il MacBook scalda, salgono sulla cyclette e pedalano |
+| 💾 | [**Lettore di salvataggi GBA**](https://github.com/Giooooonni93/lettore-salvataggi-gba) | Progetto didattico: un Arduino Nano ESP32 e due 74HC595 per leggere e riscrivere i salvataggi delle cartucce Game Boy Advance. Funziona nel simulatore, manca la prova su hardware reale |
 
-<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/dockpet.svg" width="100%" alt="Un gatto in pixel art passeggia sul Dock del Mac">
+<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/dockpet.svg" width="100%" alt="Il gatto e Baco di DockPet sul Dock del Mac">
+
+<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/gba.svg" width="100%" alt="Il salvataggio passa dalla cartuccia alla breadboard e poi al computer">
 
 ## 🔩 Com'è fatto il robot
 
