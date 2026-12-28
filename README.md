@@ -1,8 +1,8 @@
-<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/copertina.svg" width="100%" alt="Giovanni Vaccaro: un robot segue la linea nera fra scuola, montagna, palestra e salsa">
+<img src="https://giooooonni93.github.io/Giooooonni93/assets/copertina.svg" width="100%" alt="Giovanni Vaccaro: un robot segue la linea nera fra scuola, montagna, palestra e salsa">
 
 ## 👋 Ciao, sono Giovanni
 
-<img align="right" width="36%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/robot-rescue.jpg" alt="Il robot di RoboCassano visto di fianco: telaio bianco stampato in 3D, ruote e pinza azzurre">
+<img align="right" width="36%" src="https://giooooonni93.github.io/Giooooonni93/assets/robot-rescue.jpg" alt="Il robot di RoboCassano visto di fianco: telaio bianco stampato in 3D, ruote e pinza azzurre">
 
 - 🎓 Insegno **elettronica e robotica** in una scuola superiore professionale
 - 🤖 Con i ragazzi partecipo alla **RoboCup Junior**, categoria [Rescue Line](https://junior.robocup.org/rcj-rescue-line/)
@@ -26,13 +26,13 @@
 | 🐱 | [**DockPet**](https://github.com/Giooooonni93/DockPet) | La mia app per Mac, scritta in Swift: un gatto e il coleottero Baco vivono sul Dock. Se il MacBook scalda, salgono sulla cyclette e pedalano |
 | 💾 | [**Lettore di salvataggi GBA**](https://github.com/Giooooonni93/lettore-salvataggi-gba) | Progetto didattico: un Arduino Nano ESP32 e due 74HC595 per leggere e riscrivere i salvataggi delle cartucce Game Boy Advance. Funziona nel simulatore, manca la prova su hardware reale |
 
-<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/dockpet.svg" width="100%" alt="Il gatto e Baco di DockPet sul Dock del Mac">
+<img src="https://giooooonni93.github.io/Giooooonni93/assets/dockpet.svg" width="100%" alt="Il gatto e Baco di DockPet sul Dock del Mac">
 
-<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/gba.svg" width="100%" alt="Il salvataggio passa dalla cartuccia alla breadboard e poi al computer">
+<img src="https://giooooonni93.github.io/Giooooonni93/assets/gba.svg" width="100%" alt="Il salvataggio passa dalla cartuccia alla breadboard e poi al computer">
 
 ## 🔩 Com'è fatto il robot
 
-<img align="right" width="46%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/robot-salvataggio.gif" alt="GIF in pixel art: il robot prende una vittima con la pinza e la porta nel triangolo verde">
+<img align="right" width="46%" src="https://giooooonni93.github.io/Giooooonni93/assets/robot-salvataggio.gif" alt="GIF in pixel art: il robot prende una vittima con la pinza e la porta nel triangolo verde">
 
 <details open>
   <summary><b>Cervello e sensi</b></summary>
@@ -71,8 +71,8 @@
 ## 🕺 Quando spengo il saldatore
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/mtb.svg" width="190" alt="Mountain bike con i Calabroni MTB">
-  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/palestra.svg" width="190" alt="Palestra, ancora una ripetizione">
-  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/salsa.svg" width="190" alt="Salsa: 1 2 3, 5 6 7">
-  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/flipper.svg" width="190" alt="Flipper Zero, lo sto esplorando">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/mtb.svg" width="190" alt="Mountain bike con i Calabroni MTB">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/palestra.svg" width="190" alt="Palestra, ancora una ripetizione">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/salsa.svg" width="190" alt="Salsa: 1 2 3, 5 6 7">
+  <img src="https://giooooonni93.github.io/Giooooonni93/assets/flipper.svg" width="190" alt="Flipper Zero, lo sto esplorando">
 </p>
