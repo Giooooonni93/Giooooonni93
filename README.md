@@ -2,7 +2,7 @@
 
 ## 👋 Ciao, sono Giovanni
 
-<img align="right" width="36%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/robot.jpg" alt="Il robot di RoboCassano visto di fianco: telaio bianco stampato in 3D, ruote e pinza azzurre">
+<img align="right" width="36%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/robot-rescue.jpg" alt="Il robot di RoboCassano visto di fianco: telaio bianco stampato in 3D, ruote e pinza azzurre">
 
 - 🎓 Insegno **elettronica e robotica** in una scuola superiore professionale
 - 🤖 Con i ragazzi partecipo alla **RoboCup Junior**, categoria [Rescue Line](https://junior.robocup.org/rcj-rescue-line/)
