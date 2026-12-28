@@ -32,7 +32,7 @@
 
 ## 🔩 Com'è fatto il robot
 
-<img align="right" width="46%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/salvataggio.gif" alt="GIF in pixel art: il robot prende una vittima con la pinza e la porta nel triangolo verde">
+<img align="right" width="46%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/robot-salvataggio.gif" alt="GIF in pixel art: il robot prende una vittima con la pinza e la porta nel triangolo verde">
 
 <details open>
   <summary><b>Cervello e sensi</b></summary>
