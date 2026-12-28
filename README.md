@@ -1,8 +1,8 @@
-<img src="assets/copertina.svg" width="100%" alt="Giovanni Vaccaro: un robot segue la linea nera fra scuola, montagna, palestra e salsa">
+<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/copertina.svg" width="100%" alt="Giovanni Vaccaro: un robot segue la linea nera fra scuola, montagna, palestra e salsa">
 
 ## 👋 Ciao, sono Giovanni
 
-<img align="right" width="36%" src="assets/robot.jpg" alt="Il robot di RoboCassano visto di fianco: telaio bianco stampato in 3D, ruote e pinza azzurre">
+<img align="right" width="36%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/robot.jpg" alt="Il robot di RoboCassano visto di fianco: telaio bianco stampato in 3D, ruote e pinza azzurre">
 
 - 🎓 Insegno **elettronica e robotica** in una scuola superiore professionale
 - 🤖 Con i ragazzi partecipo alla **RoboCup Junior**, categoria [Rescue Line](https://junior.robocup.org/rcj-rescue-line/)
@@ -25,11 +25,11 @@
 | 🐝 | [**Calabroni MTB**](https://github.com/Giooooonni93/Calabroni) | L'app della gara a punti 2027 dei Calabroni MTB |
 | 🐱 | **DockPet** | La mia app per Mac, scritta in Swift: un gatto e il suo amico Clawd passeggiano sul Dock. Se il MacBook scalda, salgono sulla cyclette e pedalano |
 
-<img src="assets/dockpet.svg" width="100%" alt="Un gatto in pixel art passeggia sul Dock del Mac">
+<img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/dockpet.svg" width="100%" alt="Un gatto in pixel art passeggia sul Dock del Mac">
 
 ## 🔩 Com'è fatto il robot
 
-<img align="right" width="46%" src="assets/salvataggio.gif" alt="GIF in pixel art: il robot prende una vittima con la pinza e la porta nel triangolo verde">
+<img align="right" width="46%" src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/salvataggio.gif" alt="GIF in pixel art: il robot prende una vittima con la pinza e la porta nel triangolo verde">
 
 <details open>
   <summary><b>Cervello e sensi</b></summary>
@@ -68,8 +68,8 @@
 ## 🕺 Quando spengo il saldatore
 
 <p align="center">
-  <img src="assets/mtb.svg" width="190" alt="Mountain bike con i Calabroni MTB">
-  <img src="assets/palestra.svg" width="190" alt="Palestra, ancora una ripetizione">
-  <img src="assets/salsa.svg" width="190" alt="Salsa: 1 2 3, 5 6 7">
-  <img src="assets/flipper.svg" width="190" alt="Flipper Zero, lo sto esplorando">
+  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/mtb.svg" width="190" alt="Mountain bike con i Calabroni MTB">
+  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/palestra.svg" width="190" alt="Palestra, ancora una ripetizione">
+  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/salsa.svg" width="190" alt="Salsa: 1 2 3, 5 6 7">
+  <img src="https://raw.githubusercontent.com/Giooooonni93/Giooooonni93/main/assets/flipper.svg" width="190" alt="Flipper Zero, lo sto esplorando">
 </p>
